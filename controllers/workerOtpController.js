@@ -161,7 +161,7 @@ exports.sendWorkerOTP = async (req, res) => {
 
     const smsResult = await smsGatewayService.sendSMS(
       otpResult.phone,
-      `Your Vani Systems Worker login OTP is ${otpResult.otp}. Valid for 5 minutes. Do not share it with anyone.`
+      `Your TechWays Worker login OTP is ${otpResult.otp}. Valid for 5 minutes. Do not share it with anyone.`
     );
 
     console.log(
