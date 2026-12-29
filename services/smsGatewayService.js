@@ -25,7 +25,7 @@ async function sendSMS(phone, message) {
   }
 
   // Existing Android SMS Gateway endpoint
-  url.pathname = "/message";
+  url.pathname = "/3rdparty/v1/messages";
   url.search = "";
 
   const auth = Buffer.from(
