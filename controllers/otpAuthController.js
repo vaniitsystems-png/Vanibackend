@@ -90,8 +90,8 @@ exports.sendCustomerOTP = async (req, res) => {
 
     // Send OTP through Android SMS Gateway.
     const message =
-      `Your Vani Systems login OTP is ${result.otp}. ` +
-      "It is valid for 5 minutes. Do not share it with anyone.";
+      `Your TechWays login OTP is ${result.otp}. ` +
+"It is valid for 5 minutes. Do not share it with anyone.";
 
     try {
       const smsResult = await sendSMS(
